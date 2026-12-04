@@ -1,0 +1,5 @@
+order_id,customer_id,order_date,product_name,category,quantity,unit_price,order_status,city
+ORD1021,C113,2026-11-11,Laptop,Electronics,1,68000,DELIVERED,Kolhapur
+ORD1022,C101,2026-11-11,Mobile,Electronics,1,18500,SHIPPED,Pune
+ORD1023,C114,2026-11-11,Office Chair,Furniture,1,9000,PROCESSING,Nagpur
+ORD1005,C104,2026-11-03,Monitor,Electronics,1,14000,DELIVERED,Wardha
