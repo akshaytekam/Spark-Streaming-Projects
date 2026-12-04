@@ -60,3 +60,32 @@ Now:
 4. DIM_DATE — date dimension.
 5. Sales summary tables.
 6. Business KPIs using SQL.
+
+
+## Dashboard planning for Power BI:
+
+1. Sales Overview Dashboard
+- Total order value
+- Delivered revenue
+- Total orders
+- Average order value
+- Daily sales trend
+
+2. Product Performance Dashboard
+- Top-selling products
+- Category-wise revenue
+- Units sold
+- Product contribution
+
+3. Customer and Location Dashboard
+- Customer count
+- City-wise sales
+- Customer purchase frequency
+- Revenue by location
+
+4. Order Operations Dashboard
+- Delivered orders
+- Shipped orders
+- Processing orders
+- Cancellation rate
+
