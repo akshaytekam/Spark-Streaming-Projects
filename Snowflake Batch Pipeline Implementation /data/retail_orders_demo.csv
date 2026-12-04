@@ -1,0 +1,21 @@
+order_id,customer_id,order_date,product_name,category,quantity,unit_price,order_status,city
+ORD1001,C101,2026-11-01,Laptop,Electronics,1,65000,DELIVERED,Pune
+ORD1002,C102,2026-11-01,Mobile,Electronics,2,18000,DELIVERED,Mumbai
+ORD1003,C103,2026-11-02,Headphones,Accessories,1,2500,SHIPPED,Nagpur
+ORD1004,C101,2026-11-02,Keyboard,Accessories,2,1200,DELIVERED,Pune
+ORD1005,C104,2026-11-03,Monitor,Electronics,1,14000,PROCESSING,Wardha
+ORD1006,C105,2026-11-03,Mouse,Accessories,3,750,DELIVERED,Nashik
+ORD1007,C102,2026-11-04,Tablet,Electronics,1,22000,SHIPPED,Mumbai
+ORD1008,C106,2026-11-04,Office Chair,Furniture,1,8500,DELIVERED,Aurangabad
+ORD1009,C107,2026-11-05,Desk,Furniture,1,12000,CANCELLED,Pune
+ORD1010,C103,2026-11-05,USB Cable,Accessories,4,300,DELIVERED,Nagpur
+ORD1011,C108,2026-11-06,Laptop,Electronics,1,72000,PROCESSING,Amravati
+ORD1012,C109,2026-11-06,Monitor,Electronics,2,13500,SHIPPED,Mumbai
+ORD1013,C105,2026-11-07,Mouse,Accessories,2,800,DELIVERED,Nashik
+ORD1014,C110,2026-11-07,Bookshelf,Furniture,1,6800,DELIVERED,Nagpur
+ORD1015,C104,2026-11-08,Webcam,Accessories,1,3200,PROCESSING,Wardha
+ORD1016,C111,2026-11-08,Smartwatch,Electronics,1,9500,DELIVERED,Pune
+ORD1017,C106,2026-11-09,Office Chair,Furniture,2,8200,SHIPPED,Aurangabad
+ORD1018,C112,2026-11-09,Mobile,Electronics,1,19500,DELIVERED,Amravati
+ORD1019,C107,2026-11-10,Desk,Furniture,1,12500,PROCESSING,Pune
+ORD1020,C109,2026-11-10,Headphones,Accessories,2,2400,DELIVERED,Mumbai
