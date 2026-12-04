@@ -89,3 +89,6 @@ Now:
 - Processing orders
 - Cancellation rate
 
+
+**"Initially, we implemented a full batch load from ADLS Gen2 into Snowflake. Then I enhanced the pipeline to support incremental ingestion. New daily CSV files arrive in ADLS, and Snowflake's COPY INTO loads the new files into the RAW layer. We capture source-file metadata for traceability. In the staging layer, we clean and deduplicate records. We use MERGE statements to perform insert and update operations in our dimension and fact tables. This prevents duplicate order records and allows us to reflect order-status changes without reloading the entire dataset."**
+
